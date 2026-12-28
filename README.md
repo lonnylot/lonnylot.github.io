@@ -36,4 +36,6 @@ Custom domains: `lonnylot.com` and `www.lonnylot.com` (DNS CNAMEs → `lonnylot.
 - [macOS 27](https://macos27.lonnylot.com)
 - [Is it SOTA?](https://isitsota.com)
 - [Quiet Neighbor](https://github.com/lonnylot/QuietNeighbor)
+- [Tilemode](https://tilemode.app)
+- [Tilemode Mac web apps](https://tilemode.app/apps/)
 - [X @lonnylot](https://x.com/lonnylot)
