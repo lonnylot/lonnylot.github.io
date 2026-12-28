@@ -360,6 +360,37 @@
       background: linear-gradient(135deg, rgba(167, 139, 250, 0.16), transparent 55%);
     }
 
+    .card--tilemode:hover::before {
+      background: linear-gradient(135deg, rgba(251, 191, 36, 0.16), transparent 55%);
+    }
+
+    .project {
+      display: grid;
+      gap: 0.55rem;
+    }
+
+    .project-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.3rem 0.55rem;
+      padding: 0 0.2rem 0.15rem;
+      font-size: 0.8rem;
+      color: var(--text-soft);
+    }
+
+    .project-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      transition: color 0.25s var(--ease);
+    }
+
+    .project-links a:hover,
+    .project-links a:focus-visible {
+      color: var(--text);
+      outline: none;
+    }
+
     .social {
       display: flex;
       flex-wrap: wrap;
@@ -519,6 +550,37 @@
             </span>
           </div>
         </a>
+
+        <div class="project">
+          <a class="card card--tilemode" href="https://tilemode.app" rel="noopener noreferrer">
+            <div class="card-inner">
+              <div class="card-copy">
+                <div class="card-title">
+                  Tilemode
+                  <span class="card-badge">Mac</span>
+                </div>
+                <p class="card-desc">Turn any website into its own Mac app, with a global hotkey to bring it up.</p>
+                <p class="card-url">tilemode.app</p>
+              </div>
+              <span class="card-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17L17 7M9 7h8v8"/>
+                </svg>
+              </span>
+            </div>
+          </a>
+          <p class="project-links">
+            <a href="https://tilemode.app/apps/" rel="noopener noreferrer">Mac web apps</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://tilemode.app/apps/gmail-app-mac" rel="noopener noreferrer">Gmail</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://tilemode.app/apps/google-docs-app-mac" rel="noopener noreferrer">Google Docs</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://tilemode.app/apps/google-calendar-app-mac" rel="noopener noreferrer">Google Calendar</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://tilemode.app/apps/youtube-app-mac" rel="noopener noreferrer">YouTube</a>
+          </p>
+        </div>
       </div>
     </section>
 

@@ -16,6 +16,12 @@ Lonny builds playful software, web experiments, and practical tools. This site i
 - [macOS 27 — Golden Gate](https://macos27.lonnylot.com/): Interactive browser recreation of macOS 27 with responsive Liquid Glass UI and native-style apps.
 - [Is it SOTA?](https://isitsota.com/): Fully automatic AI state-of-the-art tracker — dated verdicts per category on whether a model is SOTA, computed from independent primary evidence. Run by Lare, LLC.
 - [Quiet Neighbor](https://github.com/lonnylot/QuietNeighbor): Open-source (MIT) per-app volume mixer for Mac, written in Swift.
+- [Tilemode](https://tilemode.app/): Native macOS app that turns any website into its own Mac app on a global hotkey.
+- [Tilemode Mac web apps](https://tilemode.app/apps/): Walkthroughs for turning websites into Mac apps, including Gmail, Google Docs, Google Calendar, and YouTube.
+- [Gmail app for Mac](https://tilemode.app/apps/gmail-app-mac): How to give Gmail its own Mac window and hotkey.
+- [Google Docs app for Mac](https://tilemode.app/apps/google-docs-app-mac): How to give Google Docs its own Mac window and hotkey.
+- [Google Calendar app for Mac](https://tilemode.app/apps/google-calendar-app-mac): How to give Google Calendar its own Mac window and hotkey.
+- [YouTube app for Mac](https://tilemode.app/apps/youtube-app-mac): How to give YouTube its own Mac window and hotkey.
 
 ## Social & profiles
 
